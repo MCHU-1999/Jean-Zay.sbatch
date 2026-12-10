@@ -7,8 +7,8 @@
 #SBATCH --cpus-per-task=8
 #SBATCH --hint=nomultithread
 #SBATCH --time=20:00:00                 # prepost maximum
-#SBATCH --output=logs/%x_%j.out
-#SBATCH --error=logs/%x_%j.out
+#SBATCH --output=%x_%j.out
+#SBATCH --error=%x_%j.err
 
 # Submit from the repo root:
 #   mkdir -p logs && sbatch scripts/download_dataset.slurm
