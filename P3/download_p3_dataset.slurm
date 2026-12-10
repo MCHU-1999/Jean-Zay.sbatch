@@ -21,7 +21,6 @@ mkdir -p "$TARGET"
 
 module purge
 module load anaconda-py3/2024.06
-source "$(conda info --base)/etc/profile.d/conda.sh"
 conda activate p3
 
 curl -sS -m 15 -o /dev/null https://huggingface.co || { echo "ERROR: no internet on this node"; exit 1; }
