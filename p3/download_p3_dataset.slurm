@@ -25,6 +25,8 @@ conda activate p3
 
 curl -sS -m 15 -o /dev/null https://huggingface.co || { echo "ERROR: no internet on this node"; exit 1; }
 
+cd ~/work/projects/p3-code/
+
 srun python scripts/download_dataset.py --dataset-root "$TARGET" \
   && touch "$TARGET/.ready" \
   && echo "--- Finished OK: $(date) ---"
